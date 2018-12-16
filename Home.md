@@ -1,0 +1,1 @@
+Flappy bird is a game where a bird tries to go through pipes and also tries not to touch anything. If it touches something, it dies. Gary Gani developed a flappy bird game so then people could play it! 
